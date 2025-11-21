@@ -1,4 +1,4 @@
-![Piano_Sheet_Music](https://github.com/user-attachments/assets/62554946-8d03-4ba2-a1f9-6b7d364182eb)# Thresholding using python and OpenCV
+# Thresholding using python and OpenCV
 
 ## Aim
 To segment the image using global thresholding, adaptive thresholding and Otsu's thresholding using python and OpenCV.
